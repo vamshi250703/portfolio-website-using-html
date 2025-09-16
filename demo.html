@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio Website built only with HTML">
+    <meta name="keywords" content="HTML, Portfolio, Resume, Website">
+    <meta name="author" content="Your Name">
+
+    <title>My Portfolio</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://upload.wikimedia.org/wikipedia/commons/6/6a/HTML5_logo_and_wordmark.svg">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <center><h1> Welcome to My Portfolio </h1></center>
+        <nav>
+                <center><p><big><a href="#about">About Me</a></big>&nbsp;&nbsp;&nbsp;
+                <big><a href="#projects">Projects</a></big>&nbsp;&nbsp;&nbsp;
+                <a href="#skills">Skills</a>&nbsp;&nbsp;&nbsp;
+                <a href="#gallery">Gallery</a>&nbsp;&nbsp;&nbsp;
+                <a href="#contact">Contact</a></p></center>
+        </nav>
+        <hr>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" >
+        <h2>About Me</h2>
+        <p>Hello! My name is <strong>Your Name</strong>. I am learning <em>Web Development</em> and this is my portfolio made using <mark>only HTML</mark>.</p>
+        
+        <!-- Details and Summary -->
+        <details>
+            <summary>Read More</summary>
+            <p>I love coding, problem-solving, and building creative projects. My hobbies include playing chess, reading books, and exploring new technologies.</p>
+        </details>
+        <hr>
+    </section>
+
+    <!-- Projects Section with Table -->
+    <section id="projects">
+        <h2>Projects</h2>
+        <table border="1" cellpadding="10">
+            <caption>My Project List</caption>
+            <thead>
+                <tr>
+                    <th>Project Name</th>
+                    <th>Description</th>
+                    <th>Year</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Portfolio Website</td>
+                    <td>A personal website using HTML only</td>
+                    <td>2023</td>
+                </tr>
+                <tr>
+                    <td>speech to text-Text to speech</td>
+                    <td>Converting speech into text and text into speech</td>
+                    <td>2024</td>
+                </tr>
+            </tbody>
+        </table>
+        <hr>
+    </section>
+
+    <!-- Skills Section with List -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <ol>
+            <li>HTML & Web Structure</li>
+            <li>CSS (Coming Soon 😉)</li>
+            <li>Python Basics</li>
+            <li>SQL Queries</li>
+        </ol>
+        <hr>
+    </section>
+
+    <!-- Gallery Section with Images, Figure, Audio, Video -->
+    <section id="gallery">
+        <h2>Gallery</h2>
+
+        <figure>
+            <img src="./retouch_2025020222165550.jpg" height="300" weidth="100" alt="Sample Image">
+            <figcaption>My Sample Image</figcaption>
+        </figure>
+
+        <h3>🎵 My Favorite Music</h3>
+        <audio controls>
+            <source src="./[iSongs.info] 03 - Powerhouse.mp3"  type="audio/mp3">
+            Your browser does not support audio.
+        </audio>
+
+        <h3>🎬 My Demo Video</h3>
+        <video width="320" height="240" controls>
+            <source src="./I Am The Danger -Lyric Video_ Coolie_ Superstar Rajinikanth_ Nagarjuna_ Lokesh_ Anirudh_Sun Pictures.mp4"  type="video/mp4">
+            Your browser does not support video.
+        </video>
+
+        <hr>
+    </section>
+
+    <!-- Contact Section with Form -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="4" cols="30"></textarea><br><br>
+
+            <label for="city">Choose your city:</label>
+            <select id="city" name="city">
+                <option value="kurnool">Kurnool</option>
+                <option value="hyderabad">Hyderabad</option>
+                <option value="delhi">Delhi</option>
+            </select><br><br>
+
+            <input type="checkbox" id="subscribe" name="subscribe">
+            <label for="subscribe">Subscribe to Newsletter</label><br><br>
+
+            <input type="submit" value="Send Message">
+        </form>
+        <hr>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2025 My Portfolio | Made with ❤️ using only HTML</p>
+        <address>
+            <h3> visit my resume: <a href="./D_VAMSI_KRISHNA.pdf">Resume</a>.<br> </h3>
+            <h3>Visit my portfolio: <a href="https://vamsi-bytes-showcase.lovable.app">Portfolio</a></h3>
+           <h3> Visit my github: <a href="https://github.com/">GitHub</a> </h3>
+        </address>
+    </footer>
+
+</body>
+</html>
